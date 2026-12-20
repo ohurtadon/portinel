@@ -10,7 +10,7 @@ repository = "https://github.com/ohurtadon/portinel"
 homepage = "https://ohurtadon.github.io/portinel/"
 
 [workspace.dependencies]
-bollard = { version = "0.21.1", default-features = false, features = ["pipe"] }
+bollard = { version = "0.22.0", default-features = false, features = ["pipe"] }
 listeners = "0.6.1"
 rustix = { version = "1", features = ["process"] }
 scraper = { version = "0.29", default-features = false }
